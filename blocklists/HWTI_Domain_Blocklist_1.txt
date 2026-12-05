@@ -51,6 +51,7 @@ horizon.rs
 horizonlauncher.net
 hubpasskey.com
 idokta.com
+insightjs.org
 invitefordinnerparty.vu
 juanwangccbotgithubgithub.com
 kepiron.com
