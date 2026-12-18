@@ -10,7 +10,6 @@
 a8f2aac37385.xyz
 abbouwen.nl
 account-google.com
-adoptionsanjose.com
 ads-edge.com
 adstatistics.top
 aetherisservice.cc
@@ -253,3 +252,4 @@ release.md
 rivasco-traiteur.com
 roomsranked.com
 rubytavern.com
+rzwec.com
