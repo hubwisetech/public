@@ -1,3 +1,5 @@
+release.md
+rivasco-traiteur.com
 roomsranked.com
 rubytavern.com
 rzwec.com
