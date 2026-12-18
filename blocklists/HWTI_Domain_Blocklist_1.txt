@@ -160,6 +160,7 @@ iismemleak.bt
 iisnemes.bb
 iisnemes.bd
 implantsity.pro
+internet-money.xyz
 ipv6s.icu
 iqtesti.ru
 jamboplayrush.com
@@ -233,6 +234,7 @@ pdcore01.com
 pdf-editor.su
 pealp.top
 play-google-poznajmy.com
+plexmex1bcd.tech
 police.gov.il
 portalsessiondiagnostic.com
 ppymk.top
@@ -251,5 +253,3 @@ qqpmlu.shop
 quiwq.top
 racinefeminine.org
 rateclue.com
-release.md
-rivasco-traiteur.com
