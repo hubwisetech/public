@@ -13,6 +13,7 @@ bpoliticrand.org
 bpoliticsurvey.com
 breakingxz.lat
 carrieronboardpack.com
+cdn-apihub.org
 cdnbox7258.com
 cdnhash8202.com
 coacsaleuk.com
@@ -28,6 +29,7 @@ dovuwu.com
 dpoliticrand.org
 dpoliticsurvey.com
 ecomscan.com
+edge-webcache.buzz
 feedbuzzly.com
 fl4vour.onl
 fogeri.com
@@ -86,6 +88,7 @@ selusogrowh.com
 silubo.com
 sisipe.com
 solidgatedomain.com
+staticwebhelp.com
 sutevu.com
 syncjob4080.com
 syncservice9638.com
@@ -102,8 +105,18 @@ vtb.news
 vuvemo.com
 vuzqak.com
 vzqxim.com
+webstatichelp.com
 webupdate6281.net
+whapirelay.cfd
+whbeaconloop.bond
+whboltgauge.bond
+whcablesync.cfd
+whcachesync.bond
 whcltjkyl.com
+whflarewatch.buzz
+whsparkrelay.cfd
+whstaticnode.buzz
+whturretgrid.buzz
 wivevi.com
 wusefa.com
 wvxqaz.com
